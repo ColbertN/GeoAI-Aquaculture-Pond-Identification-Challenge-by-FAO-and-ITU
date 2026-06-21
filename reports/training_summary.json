@@ -1,0 +1,159 @@
+{
+  "created_at_utc": "2026-06-15T11:42:07.542462+00:00",
+  "best_model": "lightgbm",
+  "best_params": {
+    "n_estimators": 561,
+    "learning_rate": 0.040839552460576606,
+    "num_leaves": 46,
+    "max_depth": 7,
+    "min_child_samples": 7,
+    "subsample": 0.7112797642027582,
+    "colsample_bytree": 0.7193639817810847,
+    "reg_alpha": 0.010004810849560732,
+    "reg_lambda": 4.4642468651243895e-07,
+    "min_split_gain": 0.0006075068870639022,
+    "scale_pos_weight": 1.2252106980851
+  },
+  "comparison": [
+    {
+      "f1": 0.9897959183673469,
+      "roc_auc": 0.9990937904557833,
+      "challenge_score": 0.9935150672027215,
+      "folds": 5.0,
+      "model": "lightgbm",
+      "fold_f1_mean": 0.9897912394214405,
+      "fold_roc_auc_mean": 0.999195977610368,
+      "fold_challenge_score_mean": 0.9935531346970116
+    },
+    {
+      "f1": 0.9897959183673469,
+      "roc_auc": 0.9990937904557833,
+      "challenge_score": 0.9935150672027215,
+      "folds": null,
+      "model": "blend_lightgbm_xgboost",
+      "fold_f1_mean": null,
+      "fold_roc_auc_mean": null,
+      "fold_challenge_score_mean": null
+    },
+    {
+      "f1": 0.9884763124199744,
+      "roc_auc": 0.998040266059551,
+      "challenge_score": 0.992301893875805,
+      "folds": 5.0,
+      "model": "xgboost",
+      "fold_f1_mean": 0.9884358815269391,
+      "fold_roc_auc_mean": 0.9982618425323289,
+      "fold_challenge_score_mean": 0.992366265929095
+    }
+  ],
+  "threshold": 0.5,
+  "coordinate_policy": "lon and lat are excluded from model features by SatelliteFeatureEngineer.",
+  "train_rows": 963,
+  "test_rows": 858,
+  "blend_weights": {
+    "lightgbm": 1.0,
+    "xgboost": 0.0
+  },
+  "top_shap_features": [
+    {
+      "feature": "ndwi_sar_power_interaction_q90",
+      "mean_abs_shap": 1.7233646695554996
+    },
+    {
+      "feature": "ndwi_sar_power_interaction_max",
+      "mean_abs_shap": 0.7010353113634601
+    },
+    {
+      "feature": "green_swir1_ratio_q90_q10_range",
+      "mean_abs_shap": 0.4110896245374874
+    },
+    {
+      "feature": "awei_shadow_last_z_vs_prev3",
+      "mean_abs_shap": 0.4086349997141349
+    },
+    {
+      "feature": "awei_shadow_last_z_vs_prev6",
+      "mean_abs_shap": 0.28023964590641404
+    },
+    {
+      "feature": "green_swir1_ratio_last_minus_previous_mean",
+      "mean_abs_shap": 0.2510306013153771
+    },
+    {
+      "feature": "swir1_volatility_to_mean",
+      "mean_abs_shap": 0.23622981272985574
+    },
+    {
+      "feature": "green_blue_ratio_first3_mean",
+      "mean_abs_shap": 0.23086823682654103
+    },
+    {
+      "feature": "sar_linear_sum_last3_minus_first3",
+      "mean_abs_shap": 0.2049679102940204
+    },
+    {
+      "feature": "swir2_q75",
+      "mean_abs_shap": 0.19858961608258885
+    },
+    {
+      "feature": "swir1_q75",
+      "mean_abs_shap": 0.16216092691895378
+    },
+    {
+      "feature": "ndwi_04",
+      "mean_abs_shap": 0.15135380562906497
+    },
+    {
+      "feature": "mndwi_month_diff_std",
+      "mean_abs_shap": 0.1503473651088988
+    },
+    {
+      "feature": "ndre1_04",
+      "mean_abs_shap": 0.14133347135499832
+    },
+    {
+      "feature": "ndwi_sar_power_interaction_04",
+      "mean_abs_shap": 0.12941049408608837
+    },
+    {
+      "feature": "awei_shadow_q90",
+      "mean_abs_shap": 0.1288563395341846
+    },
+    {
+      "feature": "ndwi_minus_ndvi_07",
+      "mean_abs_shap": 0.1273162855320329
+    },
+    {
+      "feature": "VV_mean",
+      "mean_abs_shap": 0.12430249481819165
+    },
+    {
+      "feature": "mndwi_minus_ndvi_07",
+      "mean_abs_shap": 0.11722813110976461
+    },
+    {
+      "feature": "red_edge_slope_last_minus_previous_mean",
+      "mean_abs_shap": 0.11582963652511166
+    },
+    {
+      "feature": "re3_re1_ratio_04",
+      "mean_abs_shap": 0.11024486780065697
+    },
+    {
+      "feature": "ndwi_sar_power_interaction_q75",
+      "mean_abs_shap": 0.1091762948754397
+    },
+    {
+      "feature": "ndvi_07",
+      "mean_abs_shap": 0.1051411187362372
+    },
+    {
+      "feature": "green_red_ratio_10",
+      "mean_abs_shap": 0.1006744939418643
+    },
+    {
+      "feature": "green_blue_ratio_last3_mean",
+      "mean_abs_shap": 0.09985329379078378
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "baseline_path": "C:\\Users\\Colbert Nekhumbe\\OneDrive\\Documents\\code lab\\GeoAI Aquaculture Pond Identification Challenge by FAO and ITU\\reports\\shap_feature_importance.csv",
+  "current_path": "C:\\Users\\Colbert Nekhumbe\\OneDrive\\Documents\\code lab\\GeoAI Aquaculture Pond Identification Challenge by FAO and ITU\\reports\\scoring_monitor_test\\shap_feature_importance.csv",
+  "top_n": 10,
+  "top_n_overlap_count": 6,
+  "top_n_overlap_fraction": 0.6,
+  "baseline_number_1_feature": "ndwi_sar_power_interaction_q90",
+  "current_number_1_feature": "ndwi_sar_power_interaction_q90",
+  "number_1_unchanged": true,
+  "top_n_exact_order_match_count": 4
+}

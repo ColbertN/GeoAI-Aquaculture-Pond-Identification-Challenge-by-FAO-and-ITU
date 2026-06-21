@@ -1,0 +1,2 @@
+reference_probability_mean,current_probability_mean,reference_positive_rate_at_0_5,current_positive_rate_at_0_5,probability_psi,probability_psi_status
+0.40563179255951304,0.4110970816709119,0.40602284527518173,0.41025641025641024,0.1687968907119791,moderate_drift

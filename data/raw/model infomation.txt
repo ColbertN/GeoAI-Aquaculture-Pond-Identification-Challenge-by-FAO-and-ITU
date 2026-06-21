@@ -1,0 +1,54 @@
+Can you identify aquaculture ponds from space?
+Aquaculture ponds are used to farm fish and shrimp in controlled water environments. They are easier to manage and more productive than open-water fishing. But to monitor them effectively, we first need to know where they are. Satellite imagery offers a reliable way to map these ponds across large areas, providing up-to-date information that supports water management, environmental monitoring, and policy decisions, especially in regions where ground-level data is hard to come by.
+
+Your goal is to build a machine learning model that predicts whether a given location is an aquaculture pond or another type of land cover, using features derived from satellite data. Each location represents a 10m × 10m patch of ground, so your model needs to be precise.
+
+There is an added challenge: your model will be trained on data from one time period and tested on data from a different one. This means your solution must remain accurate as conditions change across seasons and years — not just perform well on familiar data.
+
+By taking part in this challenge, you will contribute to global efforts in agricultural land mapping and support progress towards the United Nations Sustainable Development Goals (SDGs) for 2030.
+
+
+About FAO
+
+The Food and Agriculture Organization (FAO) is a specialized agency of the United Nations that leads international efforts to defeat hunger. Its goal is to achieve food security for all and ensure that people have regular access to enough high-quality food to lead active, healthy lives.
+
+About AI for Good - International Telecommunication Union (ITU)
+
+AI for Good is organized by ITU in partnership with 40 UN Sister Agencies. The goal of AI for Good is to identify practical applications of AI to advance the United Nations Sustainable Development Goals and scale those solutions for global impact. It’s the leading action-oriented, global & inclusive United Nations platform on AI.
+
+Evaluation
+There is a two-phase evaluation process for this challenge; the first phase is based on your leaderboard score, followed by a rubric evaluation for the top 5 on the leaderboard.
+
+Phase One: Leaderboard Evaluation
+The challenge uses multi-metric evaluation for the leaderboard ranking. The two metrics used in this phase are F1-Score and ROC-AUC. The final leaderboard score is the weighted average of the two:
+
+F1-Score (60%) — provides a balanced measure of model effectiveness by considering both precision and recall, which are crucial for imbalanced datasets where aquaculture ponds represent a small fraction of all locations
+ROC-AUC (40%) — measures how well the model ranks aquaculture pond locations above non-pond locations across all possible thresholds, providing a stable assessment of overall classification performance regardless of class imbalance
+Your model must output:
+
+A binary target indicating whether the location is an aquaculture pond or other
+A probability indicating the likelihood that the location is an aquaculture pond
+Setting a probability threshold is strictly forbidden. Your binary target should be based on the default threshold of 0.5.
+
+Phase One Evaluation (65%): Points will be awarded based on the leaderboard position: 1st place receives 10 points, 2nd place receives 9 points, and so on with 5th place receiving 6 points.
+
+Phase Two Evaluation
+Innovation and Practicality (35%): Scores will be assigned according to the following criteria:
+
+0 points: The solution is not reproducible.
+2-5 points: The solution is reproducible, but the workflow is unclear and the explanation is vague.
+6-8 points: The solution is reproducible, with a clear workflow and an adequate explanation of its novelty.
+9-10 points: The solution is reproducible, and the workflow is well aligned with the proposed approach. The submission clearly explains the key challenges and how they were addressed.
+The submission file should follow this format:
+
+ID                      TargetF1         TargetRAUC
+ID_TS_xUR2T2                1                0.87
+ID_TS_yN4Ale                0                0.12 
+
+You are provided with a tabular dataset consisting of 953 entries for training and 858 entries for testing respectively. The tabular features are derived from freely accessible satellite data across two pilot regions. They are organised as 12 monthly composites for each location, specified by latitude and longitude. The features include:
+
+Sentinel-1 (SAR) - radar backscatter bands (VH, VV) capturing surface texture and moisture
+Sentinel-2 (Optical) - multispectral surface reflectance bands capturing the spectral signature of water bodies and surrounding vegetation
+The target variable is binary: aquaculture pond (1) or other (0).
+
+The latitude and longitude should only be used to download data. They SHOULD NOT BE USE AS FEATURES.

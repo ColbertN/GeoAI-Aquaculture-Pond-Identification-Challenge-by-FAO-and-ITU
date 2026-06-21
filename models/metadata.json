@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-06-15T11:42:07.542462+00:00",
+  "best_model": "lightgbm",
+  "best_params": {
+    "n_estimators": 561,
+    "learning_rate": 0.040839552460576606,
+    "num_leaves": 46,
+    "max_depth": 7,
+    "min_child_samples": 7,
+    "subsample": 0.7112797642027582,
+    "colsample_bytree": 0.7193639817810847,
+    "reg_alpha": 0.010004810849560732,
+    "reg_lambda": 4.4642468651243895e-07,
+    "min_split_gain": 0.0006075068870639022,
+    "scale_pos_weight": 1.2252106980851
+  },
+  "comparison": [
+    {
+      "f1": 0.9897959183673469,
+      "roc_auc": 0.9990937904557833,
+      "challenge_score": 0.9935150672027215,
+      "folds": 5.0,
+      "model": "lightgbm",
+      "fold_f1_mean": 0.9897912394214405,
+      "fold_roc_auc_mean": 0.999195977610368,
+      "fold_challenge_score_mean": 0.9935531346970116
+    },
+    {
+      "f1": 0.9897959183673469,
+      "roc_auc": 0.9990937904557833,
+      "challenge_score": 0.9935150672027215,
+      "folds": null,
+      "model": "blend_lightgbm_xgboost",
+      "fold_f1_mean": null,
+      "fold_roc_auc_mean": null,
+      "fold_challenge_score_mean": null
+    },
+    {
+      "f1": 0.9884763124199744,
+      "roc_auc": 0.998040266059551,
+      "challenge_score": 0.992301893875805,
+      "folds": 5.0,
+      "model": "xgboost",
+      "fold_f1_mean": 0.9884358815269391,
+      "fold_roc_auc_mean": 0.9982618425323289,
+      "fold_challenge_score_mean": 0.992366265929095
+    }
+  ],
+  "threshold": 0.5,
+  "coordinate_policy": "lon and lat are excluded from model features by SatelliteFeatureEngineer.",
+  "train_rows": 963,
+  "test_rows": 858,
+  "blend_weights": {
+    "lightgbm": 1.0,
+    "xgboost": 0.0
+  }
+}

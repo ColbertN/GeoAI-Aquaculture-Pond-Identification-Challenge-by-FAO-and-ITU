@@ -1,0 +1,22 @@
+[project]
+name = "geoai-aquaculture-ponds"
+version = "0.1.0"
+description = "Modeling pipeline for FAO/ITU GeoAI aquaculture pond identification."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas",
+  "numpy",
+  "scikit-learn",
+  "lightgbm",
+  "xgboost",
+  "optuna",
+  "shap",
+  "matplotlib",
+  "seaborn",
+  "joblib",
+  "pypdf",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

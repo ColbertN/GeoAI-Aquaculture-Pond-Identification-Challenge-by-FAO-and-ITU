@@ -1,0 +1,31 @@
+{
+  "schema": {
+    "reference_rows": 963,
+    "current_rows": 858,
+    "missing_columns": [],
+    "extra_columns": [],
+    "current_missing_values_total": 0,
+    "current_missing_rate": 0.0
+  },
+  "prediction_drift": {
+    "reference_probability_mean": 0.40375959647960497,
+    "current_probability_mean": 0.4146035027347534,
+    "reference_positive_rate_at_0_5": 0.4039460020768432,
+    "current_positive_rate_at_0_5": 0.4114219114219114,
+    "probability_psi": 0.145256183570758,
+    "probability_psi_status": "moderate_drift"
+  },
+  "status": {
+    "data_status": "major_drift",
+    "model_status": "labels_not_available",
+    "recommendation": "investigate_and_consider_retraining",
+    "major_feature_drift_count_top_report": 60,
+    "moderate_feature_drift_count_top_report": 60
+  },
+  "labeled_metrics": null,
+  "baseline_metrics": {
+    "f1": 0.9872122762148338,
+    "roc_auc": 0.998660774072586,
+    "challenge_score": 0.9917916753579347
+  }
+}
